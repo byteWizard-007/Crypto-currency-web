@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Markets - CryptoX Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="markets">
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+  <div class="navbar-container">
+    <div class="logo">CryptoX</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="markets.html" class="active">Markets</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="analytics.html">Analytics</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <button class="btn btn-secondary">Sign In</button>
+      <button class="btn btn-primary">Get Started</button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero" style="padding: 4rem var(--spacing-lg) 2rem;">
+  <div class="hero-content">
+    <h1 style="font-size: 3rem; margin-bottom: 1rem;">Cryptocurrency Markets</h1>
+    <p>Explore over 100 cryptocurrencies with real-time prices, market data, and price charts</p>
+  </div>
+</section>
+
+<!-- MAIN CONTENT -->
+<section class="section">
+  <div class="search-filter-container">
+    <div class="search-box">
+      <input type="text" placeholder="Search by name or symbol (e.g., Bitcoin, BTC)..." />
+      <span class="search-icon">🔍</span>
+    </div>
+    <select class="filter-select">
+      <option value="">All Cryptocurrencies</option>
+      <option value="top-gainers">Top Gainers (24h)</option>
+      <option value="top-losers">Top Losers (24h)</option>
+      <option value="highest-volume">Highest Volume</option>
+      <option value="highest-price">Highest Price</option>
+      <option value="lowest-price">Lowest Price</option>
+    </select>
+  </div>
+
+  <!-- CRYPTO GRID -->
+  <div class="crypto-grid"></div>
+</section>
+
+<!-- PAGINATION INFO -->
+<section class="section" style="text-align: center; padding: var(--spacing-lg) var(--spacing-lg);">
+  <p style="color: var(--secondary-text); margin-bottom: 1rem;">
+    Displaying cryptocurrency market data in real-time. Updated every 60 seconds.
+  </p>
+  <p style="color: var(--secondary-text); font-size: 0.9rem;">
+    💡 Tip: Use the search bar to find specific cryptocurrencies, or use the filter dropdown to sort by different metrics.
+  </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-grid">
+      <div class="footer-section">
+        <h4>About CryptoX</h4>
+        <p style="margin-bottom: 1.5rem;">CryptoX is the leading cryptocurrency dashboard for traders and investors, providing real-time data and advanced analytics.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" title="Twitter">𝕏</a>
+          <a href="#" class="social-link" title="Discord">💬</a>
+          <a href="#" class="social-link" title="Telegram">✈️</a>
+          <a href="#" class="social-link" title="GitHub">🐙</a>
+        </div>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#security">Security</a></li>
+          <li><a href="#api">API</a></li>
+          <li><a href="#status">Status</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#guides">Guides</a></li>
+          <li><a href="#tutorials">Tutorials</a></li>
+          <li><a href="#documentation">Documentation</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#terms">Terms of Service</a></li>
+          <li><a href="#privacy">Privacy Policy</a></li>
+          <li><a href="#cookies">Cookie Policy</a></li>
+          <li><a href="#compliance">Compliance</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2024 CryptoX. All rights reserved. | Powered by advanced blockchain technology</p>
+      <p style="margin-top: 1rem; font-size: 0.9rem;">Disclaimer: Cryptocurrency investments carry risk. Do your own research before investing.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- BACK TO TOP BUTTON -->
+<div class="back-to-top">↑</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CryptoX - Premium Cryptocurrency Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="CryptoX - The premium cryptocurrency dashboard for traders and investors. Track, analyze, and manage your crypto portfolio with ease.">
+</head>
+<body data-page="home">
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+  <div class="navbar-container">
+    <div class="logo">CryptoX</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="markets.html">Markets</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="analytics.html">Analytics</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <button class="btn btn-secondary">Sign In</button>
+      <button class="btn btn-primary">Get Started</button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Your Gateway to Cryptocurrency Markets</h1>
+    <p>CryptoX provides real-time market data, professional analytics, and portfolio management tools for cryptocurrency traders and investors worldwide.</p>
+    <div class="hero-buttons">
+      <button class="btn btn-primary">Start Trading</button>
+      <button class="btn btn-secondary">Learn More</button>
+    </div>
+  </div>
+</section>
+
+<!-- MARKET OVERVIEW SECTION -->
+<section class="section">
+  <div class="section-title">
+    <h2>Market Overview</h2>
+    <p>Stay informed with real-time global cryptocurrency market data</p>
+  </div>
+  <div class="market-overview"></div>
+</section>
+
+<!-- TOP CRYPTOCURRENCIES SECTION -->
+<section class="section" style="background: linear-gradient(180deg, rgba(232, 244, 255, 0.5) 0%, rgba(240, 230, 255, 0.5) 100%);">
+  <div class="section-title">
+    <h2>Top Cryptocurrencies</h2>
+    <p>Leading digital assets by market capitalization</p>
+  </div>
+  <div class="crypto-grid top-cryptos-grid"></div>
+</section>
+
+<!-- FEATURED COINS SECTION -->
+<section class="section">
+  <div class="section-title">
+    <h2>Featured Coins</h2>
+    <p>Specially curated cryptocurrencies with high growth potential</p>
+  </div>
+  <div class="crypto-grid">
+    <div class="crypto-card glass-card">
+      <div class="crypto-card-header">
+        <div class="crypto-info">
+          <div class="crypto-icon">🚀</div>
+          <div class="crypto-name">
+            <h4>Solana</h4>
+            <span class="crypto-symbol">SOL</span>
+          </div>
+        </div>
+        <div class="crypto-price">$180.45</div>
+      </div>
+      <div class="crypto-details">
+        <div class="detail-item">
+          <span class="detail-label">Market Cap</span>
+          <span class="detail-value">$84B</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">24h Volume</span>
+          <span class="detail-value">$2.5B</span>
+        </div>
+      </div>
+      <p style="margin: 1rem 0; color: var(--secondary-text);">High-speed blockchain platform with sub-second finality.</p>
+      <div class="crypto-change">
+        <span class="change-badge positive">+8.15%</span>
+        <button class="btn btn-primary btn-add-portfolio">Add to Portfolio</button>
+      </div>
+    </div>
+    
+    <div class="crypto-card glass-card">
+      <div class="crypto-card-header">
+        <div class="crypto-info">
+          <div class="crypto-icon">💜</div>
+          <div class="crypto-name">
+            <h4>Polygon</h4>
+            <span class="crypto-symbol">MATIC</span>
+          </div>
+        </div>
+        <div class="crypto-price">$1.15</div>
+      </div>
+      <div class="crypto-details">
+        <div class="detail-item">
+          <span class="detail-label">Market Cap</span>
+          <span class="detail-value">$12.8B</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">24h Volume</span>
+          <span class="detail-value">$450M</span>
+        </div>
+      </div>
+      <p style="margin: 1rem 0; color: var(--secondary-text);">Ethereum scaling solution with fast transactions.</p>
+      <div class="crypto-change">
+        <span class="change-badge positive">+2.89%</span>
+        <button class="btn btn-primary btn-add-portfolio">Add to Portfolio</button>
+      </div>
+    </div>
+    
+    <div class="crypto-card glass-card">
+      <div class="crypto-card-header">
+        <div class="crypto-info">
+          <div class="crypto-icon">✨</div>
+          <div class="crypto-name">
+            <h4>Arbitrum</h4>
+            <span class="crypto-symbol">ARB</span>
+          </div>
+        </div>
+        <div class="crypto-price">$2.15</div>
+      </div>
+      <div class="crypto-details">
+        <div class="detail-item">
+          <span class="detail-label">Market Cap</span>
+          <span class="detail-value">$8.9B</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">24h Volume</span>
+          <span class="detail-value">$420M</span>
+        </div>
+      </div>
+      <p style="margin: 1rem 0; color: var(--secondary-text);">Ethereum Layer 2 solution with optimal scalability.</p>
+      <div class="crypto-change">
+        <span class="change-badge positive">+5.67%</span>
+        <button class="btn btn-primary btn-add-portfolio">Add to Portfolio</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO PREVIEW SECTION -->
+<section class="section" style="background: linear-gradient(180deg, rgba(232, 244, 255, 0.5) 0%, rgba(240, 230, 255, 0.5) 100%);">
+  <div class="section-title">
+    <h2>Portfolio Dashboard</h2>
+    <p>Manage your cryptocurrency holdings with real-time insights</p>
+  </div>
+  <div class="portfolio-grid">
+    <div class="dashboard-card">
+      <h3>Total Value</h3>
+      <div class="dashboard-value" style="color: var(--accent-blue);">$125,450.50</div>
+      <div class="dashboard-change positive">+12.5% (7 days)</div>
+    </div>
+    
+    <div class="dashboard-card">
+      <h3>Unrealized Profit</h3>
+      <div class="dashboard-value" style="color: #10b981;">+$28,750.25</div>
+      <div class="dashboard-change positive">+29.8%</div>
+    </div>
+    
+    <div class="dashboard-card">
+      <h3>Total Holdings</h3>
+      <div class="dashboard-value">12</div>
+      <div class="dashboard-change" style="color: var(--secondary-text);">Active assets</div>
+    </div>
+  </div>
+  <div style="text-align: center; margin-top: 2rem;">
+    <a href="portfolio.html" class="btn btn-primary">View Full Portfolio</a>
+  </div>
+</section>
+
+<!-- LIVE ANALYTICS PREVIEW SECTION -->
+<section class="section">
+  <div class="section-title">
+    <h2>Live Analytics</h2>
+    <p>Advanced insights into market trends and price movements</p>
+  </div>
+  
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--spacing-lg); margin-bottom: var(--spacing-lg);">
+    <div class="chart-container">
+      <h3 class="chart-title">24h Price Distribution</h3>
+      <div class="chart-canvas" style="background: linear-gradient(180deg, var(--light-blue) 0%, var(--soft-purple) 100%); height: 250px; border-radius: var(--radius-md);">
+        <div style="display: flex; align-items: flex-end; justify-content: space-around; height: 100%; padding: var(--spacing-lg); gap: 1rem;">
+          <div class="chart-bar" style="flex: 1; background: linear-gradient(180deg, #3b82f6, #3b82f6cc); border-radius: 4px 4px 0 0; height: 80%;"></div>
+          <div class="chart-bar" style="flex: 1; background: linear-gradient(180deg, #8b5cf6, #8b5cf6cc); border-radius: 4px 4px 0 0; height: 60%;"></div>
+          <div class="chart-bar" style="flex: 1; background: linear-gradient(180deg, #ec4899, #ec4899cc); border-radius: 4px 4px 0 0; height: 90%;"></div>
+          <div class="chart-bar" style="flex: 1; background: linear-gradient(180deg, #f59e0b, #f59e0bcc); border-radius: 4px 4px 0 0; height: 70%;"></div>
+          <div class="chart-bar" style="flex: 1; background: linear-gradient(180deg, #10b981, #10b981cc); border-radius: 4px 4px 0 0; height: 85%;"></div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="chart-container">
+      <h3 class="chart-title">Market Sentiment</h3>
+      <div style="padding: var(--spacing-lg); text-align: center;">
+        <div style="font-size: 3rem; color: #10b981; font-weight: 700; margin-bottom: 1rem;">72%</div>
+        <p style="color: var(--secondary-text); margin-bottom: 1.5rem;">Bullish market sentiment</p>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+          <div>
+            <p style="color: #10b981; font-weight: 600; margin-bottom: 0.5rem;">Bullish</p>
+            <p style="font-size: 1.5rem; font-weight: 700;">72%</p>
+          </div>
+          <div>
+            <p style="color: #ef4444; font-weight: 600; margin-bottom: 0.5rem;">Bearish</p>
+            <p style="font-size: 1.5rem; font-weight: 700;">28%</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div style="text-align: center;">
+    <a href="analytics.html" class="btn btn-primary">View Advanced Analytics</a>
+  </div>
+</section>
+
+<!-- WHY CRYPTOX SECTION -->
+<section class="section" style="background: linear-gradient(180deg, rgba(232, 244, 255, 0.5) 0%, rgba(240, 230, 255, 0.5) 100%);">
+  <div class="section-title">
+    <h2>Why Choose CryptoX?</h2>
+    <p>Trusted by thousands of traders and investors worldwide</p>
+  </div>
+  
+  <div class="crypto-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+    <div class="glass-card">
+      <div style="font-size: 3rem; margin-bottom: 1rem;">⚡</div>
+      <h3 style="margin-bottom: 1rem;">Real-Time Data</h3>
+      <p>Get live market data with updates every second for accurate decision-making.</p>
+    </div>
+    
+    <div class="glass-card">
+      <div style="font-size: 3rem; margin-bottom: 1rem;">🔒</div>
+      <h3 style="margin-bottom: 1rem;">Secure & Safe</h3>
+      <p>Bank-level security with encryption and multi-factor authentication for your assets.</p>
+    </div>
+    
+    <div class="glass-card">
+      <div style="font-size: 3rem; margin-bottom: 1rem;">📊</div>
+      <h3 style="margin-bottom: 1rem;">Advanced Analytics</h3>
+      <p>Professional-grade tools and indicators for technical and fundamental analysis.</p>
+    </div>
+    
+    <div class="glass-card">
+      <div style="font-size: 3rem; margin-bottom: 1rem;">💼</div>
+      <h3 style="margin-bottom: 1rem;">Portfolio Management</h3>
+      <p>Track your holdings, calculate profits/losses, and manage asset allocation.</p>
+    </div>
+    
+    <div class="glass-card">
+      <div style="font-size: 3rem; margin-bottom: 1rem;">🌍</div>
+      <h3 style="margin-bottom: 1rem;">Global Access</h3>
+      <p>Access markets from anywhere with our mobile-friendly platform available 24/7.</p>
+    </div>
+    
+    <div class="glass-card">
+      <div style="font-size: 3rem; margin-bottom: 1rem;">🎓</div>
+      <h3 style="margin-bottom: 1rem;">Education Hub</h3>
+      <p>Learn crypto trading with our comprehensive guides, tutorials, and market insights.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MARKET STATISTICS SECTION -->
+<section class="section">
+  <div class="section-title">
+    <h2>Market Statistics</h2>
+    <p>Key metrics and trends in the cryptocurrency market</p>
+  </div>
+  
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--spacing-lg); margin-bottom: var(--spacing-2xl);">
+    <div class="stat-card">
+      <h3>Market Dominance</h3>
+      <div style="margin: 1.5rem 0; text-align: center;">
+        <div style="font-size: 2.5rem; font-weight: 700; color: var(--accent-blue); margin-bottom: 0.5rem;">43.2%</div>
+        <p style="color: var(--secondary-text);">Bitcoin Dominance</p>
+      </div>
+    </div>
+    
+    <div class="stat-card">
+      <h3>Fear & Greed Index</h3>
+      <div style="margin: 1.5rem 0; text-align: center;">
+        <div style="font-size: 2.5rem; font-weight: 700; color: #f59e0b; margin-bottom: 0.5rem;">62</div>
+        <p style="color: var(--secondary-text);">Greed Territory</p>
+      </div>
+    </div>
+    
+    <div class="stat-card">
+      <h3>Exchange Inflows</h3>
+      <div style="margin: 1.5rem 0; text-align: center;">
+        <div style="font-size: 2.5rem; font-weight: 700; color: #ef4444; margin-bottom: 0.5rem;">$2.4B</div>
+        <p style="color: var(--secondary-text);">24h Inflows</p>
+      </div>
+    </div>
+    
+    <div class="stat-card">
+      <h3>Stablecoin Market</h3>
+      <div style="margin: 1.5rem 0; text-align: center;">
+        <div style="font-size: 2.5rem; font-weight: 700; color: #10b981; margin-bottom: 0.5rem;">$145B</div>
+        <p style="color: var(--secondary-text);">Total Supply</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS SECTION -->
+<section class="section" style="background: linear-gradient(180deg, rgba(232, 244, 255, 0.5) 0%, rgba(240, 230, 255, 0.5) 100%);">
+  <div class="section-title">
+    <h2>What Users Say</h2>
+    <p>Join thousands of satisfied traders and investors</p>
+  </div>
+  
+  <div class="testimonials-container">
+    <div class="testimonial-card active">
+      <div class="testimonial-rating">★★★★★</div>
+      <p class="testimonial-text">"CryptoX has completely transformed how I manage my portfolio. The real-time analytics and intuitive interface make trading so much easier. Highly recommended!"</p>
+      <p class="testimonial-author">Sarah Mitchell</p>
+      <p class="testimonial-role">Professional Trader</p>
+    </div>
+    
+    <div class="testimonial-card">
+      <div class="testimonial-rating">★★★★★</div>
+      <p class="testimonial-text">"As a beginner, I was intimidated by crypto trading. CryptoX's educational resources and user-friendly platform helped me get started with confidence."</p>
+      <p class="testimonial-author">James Rodriguez</p>
+      <p class="testimonial-role">Crypto Investor</p>
+    </div>
+    
+    <div class="testimonial-card">
+      <div class="testimonial-rating">★★★★★</div>
+      <p class="testimonial-text">"The security features and 24/7 support are outstanding. I trust CryptoX with my portfolio. The platform keeps getting better with each update."</p>
+      <p class="testimonial-author">Elena Zhang</p>
+      <p class="testimonial-role">Investment Manager</p>
+    </div>
+    
+    <div class="testimonial-card">
+      <div class="testimonial-rating">★★★★★</div>
+      <p class="testimonial-text">"The portfolio tracking and profit/loss calculations are incredibly accurate. It saved me so much time on taxes. Worth every penny!"</p>
+      <p class="testimonial-author">David Thompson</p>
+      <p class="testimonial-role">Long-term Hodler</p>
+    </div>
+    
+    <div class="carousel-buttons">
+      <button class="carousel-btn prev">←</button>
+      <button class="carousel-btn next">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ SECTION -->
+<section class="section">
+  <div class="section-title">
+    <h2>Frequently Asked Questions</h2>
+    <p>Find answers to common questions about CryptoX</p>
+  </div>
+  
+  <div class="accordion">
+    <div class="accordion-item">
+      <div class="accordion-header">
+        <span>What is CryptoX?</span>
+        <span class="accordion-icon">▼</span>
+      </div>
+      <div class="accordion-content">
+        <div class="accordion-text">
+          CryptoX is a premium cryptocurrency dashboard and portfolio management platform designed for traders and investors. We provide real-time market data, advanced analytics, portfolio tracking, and educational resources to help you make informed investment decisions.
+        </div>
+      </div>
+    </div>
+    
+    <div class="accordion-item">
+      <div class="accordion-header">
+        <span>Is CryptoX safe to use?</span>
+        <span class="accordion-icon">▼</span>
+      </div>
+      <div class="accordion-content">
+        <div class="accordion-text">
+          Yes, CryptoX uses bank-level security including 256-bit encryption, multi-factor authentication, and regular security audits. Your data and assets are protected with the highest security standards in the industry.
+        </div>
+      </div>
+    </div>
+    
+    <div class="accordion-item">
+      <div class="accordion-header">
+        <span>How much does CryptoX cost?</span>
+        <span class="accordion-icon">▼</span>
+      </div>
+      <div class="accordion-content">
+        <div class="accordion-text">
+          CryptoX offers a free basic plan with essential features and premium plans starting from $9.99/month for advanced analytics and priority support. Start with our free tier and upgrade anytime.
+        </div>
+      </div>
+    </div>
+    
+    <div class="accordion-item">
+      <div class="accordion-header">
+        <span>Can I trade directly on CryptoX?</span>
+        <span class="accordion-icon">▼</span>
+      </div>
+      <div class="accordion-content">
+        <div class="accordion-text">
+          CryptoX is a portfolio management and analytics platform. While we don't directly execute trades, we integrate with major exchanges like Binance, Coinbase, and Kraken for seamless order execution and portfolio tracking.
+        </div>
+      </div>
+    </div>
+    
+    <div class="accordion-item">
+      <div class="accordion-header">
+        <span>How do I export my portfolio data?</span>
+        <span class="accordion-icon">▼</span>
+      </div>
+      <div class="accordion-content">
+        <div class="accordion-text">
+          You can export your portfolio data in CSV, PDF, or JSON formats from your account settings. This is useful for tax reporting and analysis in other tools. Premium users get additional export options and formatting.
+        </div>
+      </div>
+    </div>
+    
+    <div class="accordion-item">
+      <div class="accordion-header">
+        <span>Is there customer support available?</span>
+        <span class="accordion-icon">▼</span>
+      </div>
+      <div class="accordion-content">
+        <div class="accordion-text">
+          We offer 24/7 customer support via email, live chat, and phone. Our support team is available in multiple languages to assist you with any questions or issues you may encounter using CryptoX.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="section" style="background: linear-gradient(135deg, var(--accent-blue) 0%, var(--accent-purple) 100%); color: white; text-align: center; border-radius: var(--radius-lg);">
+  <h2 style="color: white; margin-bottom: 1rem;">Ready to Master Crypto Trading?</h2>
+  <p style="color: rgba(255, 255, 255, 0.9); font-size: 1.1rem; margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">Join thousands of traders using CryptoX to track their investments, analyze markets, and grow their wealth. Get started for free today.</p>
+  <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+    <button class="btn" style="background: white; color: var(--accent-blue); font-weight: 600;">Start Free Trial</button>
+    <button class="btn" style="background: transparent; border: 2px solid white; color: white;">Schedule Demo</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-grid">
+      <div class="footer-section">
+        <h4>About CryptoX</h4>
+        <p style="margin-bottom: 1.5rem;">CryptoX is the leading cryptocurrency dashboard for traders and investors, providing real-time data and advanced analytics.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" title="Twitter">𝕏</a>
+          <a href="#" class="social-link" title="Discord">💬</a>
+          <a href="#" class="social-link" title="Telegram">✈️</a>
+          <a href="#" class="social-link" title="GitHub">🐙</a>
+        </div>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#security">Security</a></li>
+          <li><a href="#api">API</a></li>
+          <li><a href="#status">Status</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#guides">Guides</a></li>
+          <li><a href="#tutorials">Tutorials</a></li>
+          <li><a href="#documentation">Documentation</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#terms">Terms of Service</a></li>
+          <li><a href="#privacy">Privacy Policy</a></li>
+          <li><a href="#cookies">Cookie Policy</a></li>
+          <li><a href="#compliance">Compliance</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2024 CryptoX. All rights reserved. | Powered by advanced blockchain technology</p>
+      <p style="margin-top: 1rem; font-size: 0.9rem;">Disclaimer: Cryptocurrency investments carry risk. Do your own research before investing.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- BACK TO TOP BUTTON -->
+<div class="back-to-top">↑</div>
+
+<script src="script.js"></script>
+</body>
+</html>

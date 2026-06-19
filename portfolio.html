@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - CryptoX Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="portfolio">
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+  <div class="navbar-container">
+    <div class="logo">CryptoX</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="markets.html">Markets</a></li>
+      <li><a href="portfolio.html" class="active">Portfolio</a></li>
+      <li><a href="analytics.html">Analytics</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <button class="btn btn-secondary">Sign In</button>
+      <button class="btn btn-primary">Get Started</button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero" style="padding: 4rem var(--spacing-lg) 2rem;">
+  <div class="hero-content">
+    <h1 style="font-size: 3rem; margin-bottom: 1rem;">Your Portfolio</h1>
+    <p>Track your cryptocurrency holdings, monitor performance, and manage your assets in real-time</p>
+  </div>
+</section>
+
+<!-- MAIN CONTENT -->
+<section class="section">
+  
+  <!-- PORTFOLIO STATS -->
+  <div class="portfolio-grid" style="margin-bottom: var(--spacing-2xl);">
+    <div class="dashboard-card">
+      <h3>Portfolio Value</h3>
+      <div class="dashboard-value portfolio-total-value">$0.00</div>
+      <div class="dashboard-change" style="color: var(--secondary-text);">Total worth of all holdings</div>
+    </div>
+    
+    <div class="dashboard-card">
+      <h3>Unrealized Profit/Loss</h3>
+      <div class="dashboard-value portfolio-total-profit">$0.00</div>
+      <div class="dashboard-change portfolio-profit-percent positive">+0.00%</div>
+    </div>
+    
+    <div class="dashboard-card">
+      <h3>Total Holdings</h3>
+      <div class="dashboard-value holdings-count">0</div>
+      <div class="dashboard-change" style="color: var(--secondary-text);">Different cryptocurrencies</div>
+    </div>
+  </div>
+
+  <!-- ALLOCATION CHART -->
+  <div class="chart-container" style="margin-bottom: var(--spacing-2xl);">
+    <h3 class="chart-title">Portfolio Allocation</h3>
+    <canvas id="allocationChart" class="allocation-chart" width="600" height="400"></canvas>
+  </div>
+
+  <!-- HOLDINGS TABLE -->
+  <div class="chart-container" style="margin-bottom: var(--spacing-2xl);">
+    <h3 class="chart-title">Your Holdings</h3>
+    <div class="table-container">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Asset</th>
+            <th>Amount</th>
+            <th>Current Price</th>
+            <th>Total Value</th>
+            <th>Buy Price</th>
+            <th>Profit/Loss</th>
+            <th>Return %</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="holdingsTable">
+          <tr>
+            <td colspan="8" style="text-align: center; padding: 3rem;">
+              <p style="color: var(--secondary-text); margin-bottom: 1.5rem;">No holdings yet. Start building your portfolio!</p>
+              <a href="markets.html" class="btn btn-primary">Add Cryptocurrencies</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- HOLDINGS GRID (CARD VIEW) -->
+  <div style="margin-bottom: var(--spacing-2xl);">
+    <h3 style="margin-bottom: var(--spacing-lg);">Holdings Overview</h3>
+    <div class="crypto-grid portfolio-holdings"></div>
+  </div>
+
+  <!-- ADD ASSET SECTION -->
+  <div class="glass-card" style="text-align: center; padding: var(--spacing-2xl); background: linear-gradient(135deg, var(--light-blue) 0%, var(--soft-purple) 100%);">
+    <h3 style="margin-bottom: 1rem;">Looking to add more assets?</h3>
+    <p style="margin-bottom: 1.5rem; color: var(--secondary-text);">Browse our complete list of cryptocurrencies and add them to your portfolio.</p>
+    <a href="markets.html" class="btn btn-primary">Browse Markets</a>
+  </div>
+
+</section>
+
+<!-- PORTFOLIO TIPS -->
+<section class="section" style="background: linear-gradient(180deg, rgba(232, 244, 255, 0.5) 0%, rgba(240, 230, 255, 0.5) 100%);">
+  <div class="section-title">
+    <h2>Portfolio Management Tips</h2>
+    <p>Best practices for managing your cryptocurrency portfolio</p>
+  </div>
+  
+  <div class="crypto-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+    <div class="glass-card">
+      <div style="font-size: 2.5rem; margin-bottom: 1rem;">🎯</div>
+      <h4 style="margin-bottom: 1rem;">Diversify Your Holdings</h4>
+      <p>Don't put all your money into one cryptocurrency. Spread your investment across different assets to reduce risk.</p>
+    </div>
+    
+    <div class="glass-card">
+      <div style="font-size: 2.5rem; margin-bottom: 1rem;">📊</div>
+      <h4 style="margin-bottom: 1rem;">Monitor Performance</h4>
+      <p>Regularly check your portfolio performance and adjust your asset allocation based on market conditions.</p>
+    </div>
+    
+    <div class="glass-card">
+      <div style="font-size: 2.5rem; margin-bottom: 1rem;">🔄</div>
+      <h4 style="margin-bottom: 1rem;">Rebalance Regularly</h4>
+      <p>Rebalance your portfolio quarterly to maintain your target asset allocation and manage risk effectively.</p>
+    </div>
+    
+    <div class="glass-card">
+      <div style="font-size: 2.5rem; margin-bottom: 1rem;">💰</div>
+      <h4 style="margin-bottom: 1rem;">Dollar Cost Averaging</h4>
+      <p>Invest fixed amounts regularly instead of lump sums. This strategy can reduce the impact of market volatility.</p>
+    </div>
+    
+    <div class="glass-card">
+      <div style="font-size: 2.5rem; margin-bottom: 1rem;">🛡️</div>
+      <h4 style="margin-bottom: 1rem;">Security First</h4>
+      <p>Always use secure wallets, enable 2FA, and never share your private keys. Your security is your responsibility.</p>
+    </div>
+    
+    <div class="glass-card">
+      <div style="font-size: 2.5rem; margin-bottom: 1rem;">📚</div>
+      <h4 style="margin-bottom: 1rem;">Keep Learning</h4>
+      <p>Stay updated with market news, trends, and educational content. Knowledge is your best investment tool.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TEST PORTFOLIO SECTION -->
+<section class="section">
+  <div class="section-title">
+    <h2>Test Your Portfolio</h2>
+    <p>Add test holdings to your portfolio to see how the tracking works</p>
+  </div>
+  
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--spacing-lg);">
+    <div class="glass-card">
+      <h4 style="margin-bottom: 1rem;">Bitcoin (BTC)</h4>
+      <p style="margin-bottom: 1.5rem; color: var(--secondary-text);">Add 0.5 BTC to your portfolio</p>
+      <button class="btn btn-primary" onclick="addToPortfolio('BTC', 0.5)">Add 0.5 BTC</button>
+    </div>
+    
+    <div class="glass-card">
+      <h4 style="margin-bottom: 1rem;">Ethereum (ETH)</h4>
+      <p style="margin-bottom: 1.5rem; color: var(--secondary-text);">Add 5 ETH to your portfolio</p>
+      <button class="btn btn-primary" onclick="addToPortfolio('ETH', 5)">Add 5 ETH</button>
+    </div>
+    
+    <div class="glass-card">
+      <h4 style="margin-bottom: 1rem;">Solana (SOL)</h4>
+      <p style="margin-bottom: 1.5rem; color: var(--secondary-text);">Add 20 SOL to your portfolio</p>
+      <button class="btn btn-primary" onclick="addToPortfolio('SOL', 20)">Add 20 SOL</button>
+    </div>
+    
+    <div class="glass-card">
+      <h4 style="margin-bottom: 1rem;">Polygon (MATIC)</h4>
+      <p style="margin-bottom: 1.5rem; color: var(--secondary-text);">Add 500 MATIC to your portfolio</p>
+      <button class="btn btn-primary" onclick="addToPortfolio('MATIC', 500)">Add 500 MATIC</button>
+    </div>
+    
+    <div class="glass-card">
+      <h4 style="margin-bottom: 1rem;">Chainlink (LINK)</h4>
+      <p style="margin-bottom: 1.5rem; color: var(--secondary-text);">Add 50 LINK to your portfolio</p>
+      <button class="btn btn-primary" onclick="addToPortfolio('LINK', 50)">Add 50 LINK</button>
+    </div>
+    
+    <div class="glass-card">
+      <h4 style="margin-bottom: 1rem;">Clear Portfolio</h4>
+      <p style="margin-bottom: 1.5rem; color: var(--secondary-text);">Remove all holdings from portfolio</p>
+      <button class="btn btn-outline" onclick="clearPortfolio()">Clear All</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-grid">
+      <div class="footer-section">
+        <h4>About CryptoX</h4>
+        <p style="margin-bottom: 1.5rem;">CryptoX is the leading cryptocurrency dashboard for traders and investors, providing real-time data and advanced analytics.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" title="Twitter">𝕏</a>
+          <a href="#" class="social-link" title="Discord">💬</a>
+          <a href="#" class="social-link" title="Telegram">✈️</a>
+          <a href="#" class="social-link" title="GitHub">🐙</a>
+        </div>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#security">Security</a></li>
+          <li><a href="#api">API</a></li>
+          <li><a href="#status">Status</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#guides">Guides</a></li>
+          <li><a href="#tutorials">Tutorials</a></li>
+          <li><a href="#documentation">Documentation</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#terms">Terms of Service</a></li>
+          <li><a href="#privacy">Privacy Policy</a></li>
+          <li><a href="#cookies">Cookie Policy</a></li>
+          <li><a href="#compliance">Compliance</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2024 CryptoX. All rights reserved. | Powered by advanced blockchain technology</p>
+      <p style="margin-top: 1rem; font-size: 0.9rem;">Disclaimer: Cryptocurrency investments carry risk. Do your own research before investing.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- BACK TO TOP BUTTON -->
+<div class="back-to-top">↑</div>
+
+<script src="script.js"></script>
+<script>
+  // Additional portfolio page scripts
+  function clearPortfolio() {
+    if (confirm('Are you sure you want to clear your entire portfolio?')) {
+      portfolio = [];
+      savePortfolioToStorage();
+      updatePortfolioDisplay();
+      const holdingsCount = document.querySelector('.holdings-count');
+      if (holdingsCount) holdingsCount.textContent = '0';
+    }
+  }
+  
+  // Update holdings count
+  function updateHoldingsCount() {
+    const holdingsCount = document.querySelector('.holdings-count');
+    if (holdingsCount) {
+      holdingsCount.textContent = portfolio.length;
+    }
+  }
+  
+  // Listen for portfolio changes
+  document.addEventListener('DOMContentLoaded', () => {
+    updateHoldingsCount();
+  });
+  
+  // Create holdings table
+  function updateHoldingsTable() {
+    const tbody = document.querySelector('#holdingsTable');
+    if (!tbody) return;
+    
+    if (portfolio.length === 0) {
+      tbody.innerHTML = `
+        <tr>
+          <td colspan="8" style="text-align: center; padding: 3rem;">
+            <p style="color: var(--secondary-text); margin-bottom: 1.5rem;">No holdings yet. Start building your portfolio!</p>
+            <a href="markets.html" class="btn btn-primary">Add Cryptocurrencies</a>
+          </td>
+        </tr>
+      `;
+      return;
+    }
+    
+    tbody.innerHTML = portfolio.map(holding => {
+      const crypto = allCryptos.find(c => c.symbol === holding.symbol);
+      if (!crypto) return '';
+      
+      const currentValue = holding.amount * crypto.price;
+      const originalValue = holding.amount * holding.buyPrice;
+      const profit = currentValue - originalValue;
+      const profitPercent = ((profit / originalValue) * 100).toFixed(2);
+      const profitClass = profit >= 0 ? 'positive' : 'negative';
+      const profitSign = profit >= 0 ? '+' : '';
+      
+      return `
+        <tr>
+          <td style="font-weight: 600;">${holding.symbol}</td>
+          <td>${holding.amount.toFixed(6)}</td>
+          <td>$${crypto.price.toLocaleString('en-US', { maximumFractionDigits: 2 })}</td>
+          <td style="font-weight: 600;">$${currentValue.toLocaleString('en-US', { maximumFractionDigits: 2 })}</td>
+          <td>$${holding.buyPrice.toLocaleString('en-US', { maximumFractionDigits: 2 })}</td>
+          <td style="color: ${profit >= 0 ? '#10b981' : '#ef4444'}; font-weight: 600;">
+            ${profitSign}$${Math.abs(profit).toLocaleString('en-US', { maximumFractionDigits: 2 })}
+          </td>
+          <td style="color: ${profit >= 0 ? '#10b981' : '#ef4444'}; font-weight: 600;">
+            ${profitSign}${profitPercent}%
+          </td>
+          <td>
+            <button class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.85rem;" onclick="removeFromPortfolio('${holding.symbol}')">Remove</button>
+          </td>
+        </tr>
+      `;
+    }).join('');
+  }
+  
+  // Override updatePortfolioDisplay to also update table
+  const originalUpdatePortfolioDisplay = updatePortfolioDisplay;
+  updatePortfolioDisplay = function() {
+    originalUpdatePortfolioDisplay();
+    updateHoldingsTable();
+    updateHoldingsCount();
+  };
+  
+  // Update table on page load
+  document.addEventListener('DOMContentLoaded', () => {
+    updateHoldingsTable();
+  });
+</script>
+</body>
+</html>
